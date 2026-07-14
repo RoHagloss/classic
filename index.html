@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>RoHaGLOSS — Lip Care & Gloss</title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<h1 class="brand">RoHa<span>GLOSS</span></h1>
+			<nav class="nav">
+				<a href="#services">Services</a>
+				<a href="#gallery">Gallery</a>
+				<a href="#contact">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-inner">
+				<div class="hero-text">
+					<h2>Shine with confidence</h2>
+					<p class="lead">Lip oils, scrubs, moisturizers and high-shine glosses crafted to give you a smooth, radiant finish.</p>
+
+					<div class="actions">
+						<a id="emailBtn" class="btn primary" href="mailto:hamzahhafsoh17@gmail.com?subject=RoHaGLOSS%20Inquiry&body=Hello%20RoHaGLOSS%2C%0A%0AI%20am%20interested%20in%20your%20products.%20Please%20send%20details.%0A%0ARegards%2C">Send Email</a>
+						<a class="btn ghost" href="https://mail.google.com/mail/?view=cm&fs=1&to=hamzahhafsoh17@gmail.com&su=RoHaGLOSS%20Inquiry&body=Hello%20RoHaGLOSS%2C%0A%0AI%20am%20interested%20in%20your%20products.%0A%0ARegards%2C" target="_blank" rel="noopener">Open in Gmail</a>
+					</div>
+
+					<ul class="socials">
+						<li><strong>App:</strong> Jiji</li>
+						<li><strong>Name:</strong> Hafsoh Hamzat</li>
+						<li><strong>Email:</strong> <a href="mailto:hamzahhafsoh17@gmail.com">hamzahhafsoh17@gmail.com</a></li>
+					</ul>
+				</div>
+
+				<div class="hero-media">
+					<div class="mock-image">Upload product photos here</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="services" class="services container">
+			<h3>Services</h3>
+			<ul class="service-list">
+				<li>Lip oils & lip care</li>
+				<li>Lip scrubs & lip balms</li>
+				<li>Lip moisturizers</li>
+				<li>Lip gloss & many more</li>
+			</ul>
+		</section>
+
+		<section id="gallery" class="gallery container">
+			<h3>Gallery / Inventory</h3>
+			<p class="muted">(You can add product images here — I'll leave placeholders for when you upload them.)</p>
+			<div class="grid">
+				<div class="card">Image 1</div>
+				<div class="card">Image 2</div>
+				<div class="card">Image 3</div>
+			</div>
+		</section>
+
+		<section id="contact" class="contact container">
+			<h3>Contact</h3>
+			<p>Prefer to reach out on Jiji? Search for <strong>Hafsoh Hamzat</strong> on the Jiji app.</p>
+			<p>Or send an email using the button above — it will open your mail app with the business address and a default message.</p>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; <span id="year"></span> RoHaGLOSS — All rights reserved.</p>
+		</div>
+	</footer>
+
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+	</script>
+</body>
+</html>
+
